@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Salary Calculator</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f6f8;
+            color: #222;
+            margin: 0;
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: #1f2937;
+            color: white;
+            padding: 25px;
+            text-align: center;
+        }
+
+        nav {
+            background-color: #111827;
+            padding: 12px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+
+        main {
+            max-width: 700px;
+            margin: 25px auto;
+            background-color: white;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+        }
+
+        label {
+            display: block;
+            margin-top: 12px;
+            font-weight: bold;
+        }
+
+        input {
+            padding: 9px;
+            width: 100%;
+            max-width: 300px;
+            margin-top: 5px;
+            border: 1px solid #9ca3af;
+            border-radius: 5px;
+        }
+
+        button {
+            margin-top: 15px;
+            padding: 10px 18px;
+            background-color: #2563eb;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+
+        button:hover {
+            background-color: #1d4ed8;
+        }
+
+        #salaryOutput {
+            margin-top: 15px;
+            font-weight: bold;
+            color: #065f46;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Salary Calculator</h1>
+        <p>Estimate annual salary from hourly pay</p>
+    </header>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="work.html">Work Experience</a>
+        <a href="form.html">Salary Calculator</a>
+    </nav>
+
+    <main>
+        <p>Enter your hourly pay and weekly hours to calculate an estimated yearly salary.</p>
+
+        <label for="pay">Hourly Pay:</label>
+        <input type="number" id="pay" placeholder="Example: 23.50" step="0.01">
+
+        <label for="hours">Hours Per Week:</label>
+        <input type="number" id="hours" placeholder="Example: 40" step="0.5">
+
+        <br>
+        <button onclick="calculateSalary()">Calculate Salary</button>
+
+        <p id="salaryOutput"></p>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

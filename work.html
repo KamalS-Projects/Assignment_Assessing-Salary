@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Work Experience</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f4f6f8;
+            color: #222;
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: #1f2937;
+            color: white;
+            padding: 25px;
+            text-align: center;
+        }
+
+        nav {
+            background-color: #111827;
+            padding: 12px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+
+        main {
+            max-width: 900px;
+            margin: 25px auto;
+            padding: 0 15px;
+        }
+
+        section {
+            background-color: white;
+            padding: 22px;
+            margin-bottom: 22px;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+        }
+
+        h2 {
+            color: #1f2937;
+            border-bottom: 2px solid #d1d5db;
+            padding-bottom: 8px;
+        }
+
+        .job-title {
+            font-weight: bold;
+            color: #374151;
+            margin-bottom: 5px;
+        }
+
+        ul {
+            margin-top: 10px;
+        }
+
+        li {
+            margin-bottom: 8px;
+        }
+
+        label {
+            display: block;
+            margin-top: 12px;
+            font-weight: bold;
+        }
+
+        input {
+            padding: 9px;
+            width: 100%;
+            max-width: 300px;
+            margin-top: 5px;
+            border: 1px solid #9ca3af;
+            border-radius: 5px;
+        }
+
+        button {
+            margin-top: 15px;
+            padding: 10px 18px;
+            background-color: #2563eb;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+
+        button:hover {
+            background-color: #1d4ed8;
+        }
+
+        #salaryOutput {
+            margin-top: 15px;
+            font-weight: bold;
+            color: #065f46;
+        }
+
+        footer {
+            text-align: center;
+            padding: 18px;
+            background-color: #1f2937;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Work Experience</h1>
+        <p>My work experience and salary calculator</p>
+    </header>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="work.html">Work Experience</a>
+        <a href="form.html">Salary Calculator</a>
+    </nav>
+
+    <main>
+        <section>
+            <h2>Recent Employment</h2>
+            <p class="job-title">Direct Support Lead — NYS Office for People With Developmental Disabilities</p>
+            <p>Troy, NY | August 2025 – Present</p>
+            <ul>
+                <li>Follow safety procedures and supervision protocols to support a safe environment for individuals and staff.</li>
+                <li>Assist individuals with daily routines, personal support needs, and program activities.</li>
+                <li>Maintain accurate documentation, daily notes, and incident reports in a regulated work setting.</li>
+                <li>Communicate with coworkers, supervisors, and support teams to keep daily operations organized.</li>
+                <li>Respond calmly during emergencies and follow agency procedures when problems come up.</li>
+                <li>Help train and guide team members during shifts to make sure responsibilities are completed correctly.</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Previous Employment</h2>
+            <p class="job-title">Manager — Big Apple</p>
+            <p>New York | Previous Employment</p>
+            <ul>
+                <li>Supervised daily store operations and helped make sure employees completed assigned tasks.</li>
+                <li>Provided customer service by answering questions, solving problems, and keeping customers satisfied.</li>
+                <li>Handled register transactions, cash balancing, and basic sales responsibilities.</li>
+                <li>Stocked products, organized merchandise, and kept the store clean and presentable.</li>
+                <li>Communicated with staff to keep shifts running smoothly during busy hours.</li>
+                <li>Followed company policies for safety, customer service, and workplace organization.</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Salary Calculator</h2>
+            <p>Use this calculator to estimate yearly salary based on hourly pay and weekly hours.</p>
+
+            <label for="pay">Hourly Pay:</label>
+            <input type="number" id="pay" placeholder="Example: 23.50" step="0.01">
+
+            <label for="hours">Hours Per Week:</label>
+            <input type="number" id="hours" placeholder="Example: 40" step="0.5">
+
+            <br>
+            <button onclick="calculateSalary()">Calculate Salary</button>
+
+            <p id="salaryOutput"></p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Resume Website</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

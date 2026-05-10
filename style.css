@@ -1,0 +1,108 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #f4f6f8;
+    color: #222;
+    line-height: 1.6;
+}
+
+header {
+    background-color: #1f2937;
+    color: white;
+    padding: 25px;
+    text-align: center;
+}
+
+nav {
+    background-color: #111827;
+    padding: 12px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+main {
+    max-width: 900px;
+    margin: 25px auto;
+    padding: 0 15px;
+}
+
+section {
+    background-color: white;
+    padding: 22px;
+    margin-bottom: 22px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+h2 {
+    color: #1f2937;
+    border-bottom: 2px solid #d1d5db;
+    padding-bottom: 8px;
+}
+
+.job-title {
+    font-weight: bold;
+    color: #374151;
+    margin-bottom: 5px;
+}
+
+ul {
+    margin-top: 10px;
+}
+
+li {
+    margin-bottom: 8px;
+}
+
+label {
+    display: block;
+    margin-top: 12px;
+    font-weight: bold;
+}
+
+input {
+    padding: 9px;
+    width: 100%;
+    max-width: 300px;
+    margin-top: 5px;
+    border: 1px solid #9ca3af;
+    border-radius: 5px;
+}
+
+button {
+    margin-top: 15px;
+    padding: 10px 18px;
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover {
+    background-color: #1d4ed8;
+}
+
+#salaryOutput {
+    margin-top: 15px;
+    font-weight: bold;
+    color: #065f46;
+}
+
+footer {
+    text-align: center;
+    padding: 18px;
+    background-color: #1f2937;
+    color: white;
+}
